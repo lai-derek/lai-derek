@@ -14,12 +14,7 @@ A Windows app that uses local AI to turn audio into text, study notes, and summa
 
 ### [Student Workspace](https://github.com/lai-derek/student-workspace)
 
-Shared infrastructure for a private student workspace containing profile information, source documents, and application drafts. Handles installation, updates, backups, saved evidence, and shared application-writing skills. Two tools use the same records, and one [setup download](https://github.com/lai-derek/student-workspace/releases/latest) installs either or both:
-
-- **[Opportunity Discovery](https://github.com/lai-derek/opportunity-discovery):** Collects public internship, research, program, and event listings, tracks changes, and screens leads against a profile. A searchable dashboard supports reviewing leads and tracking applications.
-- **[Academic Planning](https://github.com/lai-derek/academic-planning):** Tracks UCLA degree requirements, credit, and course plans, builds ranked section schedules, and generates an Excel planner and advising reports.
-
-Users can work with their own AI agent to organize records, investigate eligibility, plan courses, and prepare drafts from profile information and source documents. The tools themselves run without a built-in AI service.
+A Windows app that uses AI to find internships, tailor résumés, and fill out applications. Adapters for Greenhouse, Lever, Ashby, and Workday pull postings from about 250 job boards into SQLite with change tracking, and the AI picks the best fits for the student's profile. Playwright fills forms in Chrome and rereads every field against the student's confirmed answers before Submit. It runs as a local FastAPI and React app, connects to OpenAI through Sign in with ChatGPT, encrypts personal details with Windows DPAPI, and ships as a Windows [setup download](https://github.com/lai-derek/student-workspace/releases/latest).
 
 ## Interests
 
