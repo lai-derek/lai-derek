@@ -10,7 +10,7 @@ A transistor-based audio oscillator inspired by a DJ deck, with an RC-filtered o
 
 ### [Audio Transcriber](https://github.com/lai-derek/audio-transcriber)
 
-A Windows app that uses local AI to turn audio into text, study notes, and summaries. NVIDIA's Parakeet TDT handles speech recognition through sherpa-onnx, and a Qwen2.5 7B model runs on any Windows PC, accelerated on Intel integrated graphics with Intel's OpenVINO GenAI. It can import audio from a link, including signed-in course pages, by capturing the stream over the Chrome DevTools Protocol, types dictation into any app, and ships as a Windows [installer](https://github.com/lai-derek/audio-transcriber/releases/latest) with in-app updates.
+A Windows app that uses local AI to turn lecture recordings into transcripts, study notes, and summaries with timestamped playback. Supports importing recordings from signed-in course pages and live dictation into other apps. Runs NVIDIA Parakeet for speech recognition and Qwen2.5 7B through Intel OpenVINO GenAI, with inference optimizations that reduced transcript cleanup from 135 to 14 seconds on a 15-minute talk. Available as a Windows [installer](https://github.com/lai-derek/audio-transcriber/releases/latest).
 
 ### [Student Workspace](https://github.com/lai-derek/student-workspace)
 
