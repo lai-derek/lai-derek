@@ -4,9 +4,9 @@ Electrical Engineering student at UCLA interested in electronics, machine learni
 
 ## Projects
 
-### [Analog Audio Oscillator](https://github.com/lai-derek/analog-audio-oscillator)
+### [Analog Audio Oscillator with Computer Vision](https://github.com/lai-derek/analog-audio-oscillator)
 
-A transistor-based audio oscillator inspired by a DJ deck, with an RC-filtered output that drives a passive buzzer. A potentiometer and two timing switches adjust the pitch. Holding a button fades the buzzer and LED through a separate RC envelope. Includes an LTspice model and a PyTorch CNN for reading the control positions from photos to estimate output.
+A DJ-deck-inspired analog audio oscillator built with discrete transistors, switchable timing capacitors, an RC low-pass filter, and a button-controlled audio and LED fade. A two-stage PyTorch CNN, trained from scratch on 80 manually labeled photographs and evaluated on 40 more, identifies the control settings. The software combines these predictions with potentiometer calibration and SPICE simulations to estimate the oscillator's frequency from a single photograph.
 
 ### [Audio Transcriber](https://github.com/lai-derek/audio-transcriber)
 
