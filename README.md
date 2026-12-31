@@ -14,7 +14,7 @@ A Windows app that uses local AI to turn lecture recordings into transcripts, st
 
 ### [Student Workspace](https://github.com/lai-derek/student-workspace)
 
-A Windows app that uses AI to find internships, tailor résumés, and fill out applications. Adapters for Greenhouse, Lever, Ashby, and Workday pull postings from about 250 job boards into SQLite with change tracking, and the AI picks the best fits for the student's profile. Playwright fills forms in Chrome and rereads every field against the student's confirmed answers before Submit. It runs as a local FastAPI and React app, connects to OpenAI through Sign in with ChatGPT, encrypts personal details with Windows DPAPI, and ships as a Windows [setup download](https://github.com/lai-derek/student-workspace/releases/latest).
+A full-stack Windows app that lets students search for internships in natural language, tailor résumés using evidence from their projects, and track applications through interviews. A concurrent Python pipeline collects and deduplicates postings from roughly 250 public sources, tracking changes in SQLite. The React interface and AI assistant share a local FastAPI backend. The assistant derives its tools from the application's OpenAPI schema, with server-enforced permissions and support for rolling back workspace changes. [Releases](https://github.com/lai-derek/student-workspace/releases) · [Demo](https://github.com/lai-derek/student-workspace#demo)
 
 ## Interests
 
