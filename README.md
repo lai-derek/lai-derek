@@ -20,4 +20,4 @@ A full-stack Windows app that lets students search for internships in natural la
 
 Analog electronics · Computer vision · Local AI · Developer tools · Product development
 
-[LinkedIn](https://www.linkedin.com/in/lai-derek)
+[LinkedIn](https://www.linkedin.com/in/lai-derek) · [Website](https://dereklai.dev)
